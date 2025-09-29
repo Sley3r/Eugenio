@@ -15,3 +15,14 @@
       justify-content: center;
       align-items: center;
     }
+
+    a {
+      font-family: Arial, sans-serif;
+      background-color: #f0f0f0; /* color de fondo */
+      color: #333; /* color de texto */
+      line-height: 1.5;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
